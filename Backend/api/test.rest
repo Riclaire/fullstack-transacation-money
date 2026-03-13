@@ -1,0 +1,36 @@
+POST http://localhost:8000/api/transactions/
+Content-Type: application/json
+
+{
+    "text": "Salaire juin 2024",
+    "amount": 50000000
+}
+
+
+###
+GET  http://localhost:8000/api/transactions/
+
+
+
+###
+DELETE http://localhost:8000/api/transactions/a932fc38-25fb-437b-bf6c-20263abbe4f6/
+
+
+
+###
+PUT http://localhost:8000/api/transactions/9831889a-52d7-4da8-833e-9766da52c4d5/
+Content-Type: application/json
+
+{
+    "text": "Salaire fevrier 2024",
+    "amount": -2350000
+}
+
+
+###
+PATCH http://localhost:8000/api/transactions/9831889a-52d7-4da8-833e-9766da52c4d5/
+Content-Type: application/json
+
+{
+    "amount": 2350000
+}
